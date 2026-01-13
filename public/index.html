@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas</title>
+</head>
+
+<body>
+    <section class="container">
+        <h1>Gerador de senha</h1>
+        <div class="senha-gerada">
+            <p class="selecione">Selecione as opções</p>
+        </div>
+
+        <div class="row">
+            <label>Quantidade de caracteres</label>
+            <input value ='5' type="number" min="1" max="20" class="qtd-chars">
+        </div>
+        <div class="row">
+            <label for="num">Adicionar numeros</label>
+            <input type="checkbox" id="num" class="chk-num" checked>
+        </div>
+        <div class="row">
+            <label for="upper">Letras maiusculas</label>
+            <input type="checkbox" id="upper" class="chk-upperCase">
+        </div>
+        <div class="row">
+            <label for="lower">Letras minusculas</label>
+            <input type="checkbox" id="lower" class="chk-lowerCase" checked>
+        </div>
+        <div class="row">
+            <label for="simbol">Adicionar simbolos</label>
+            <input type="checkbox" id="simbol" class="chk-simbol">
+        </div>
+
+
+        <button type="button" class="gerar-senha">Gerar senha</button>
+    </section>
+
+    <script src="assets/js/bundle.js"></script>
+</body>
+
+</html>
